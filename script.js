@@ -3,3 +3,9 @@ function abrirPais(pais) {
     window.location.href = "brasil.html";
   }
 }
+
+function abrirsp(sp) {
+  if (sp === "sp") {
+    window.location.href = "sp.html";
+  }
+}
